@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Krishna Atelier — Android wardrobe &amp; offline virtual try-on</title>
+<meta name="description" content="Compare three fittings, inspect a six-model ONNX pipeline and try the native Kotlin wardrobe. An Android engineering case study by @saikrishna070304.">
+<meta property="og:title" content="Krishna Atelier · An offline fitting room for Android">
+<meta property="og:description" content="Move the divider to compare three looks. Then explore the Android code, model optimizations and test results.">
+<meta property="og:image" content="https://saikrishna070304.github.io/krishna-atelier/assets/cover.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#f7f4ed">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" href="assets/playfair_display.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/jacket.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+ <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v14M6 10l6 6 6-6M4 16v5h16v-5"/></symbol>
+ <symbol id="drag" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5"/></symbol>
+</svg>
+<header class="wrap">
+ <a class="brand" href="#top"><img src="mark.svg" width="40" height="40" alt="">Krishna Atelier</a>
+ <nav aria-label="Main"><a href="#studio">Fitting room</a><a href="#engineering">Engineering</a><a href="#evidence">Results</a></nav>
+ <a class="code" href="https://github.com/saikrishna070304/krishna-atelier">GitHub <svg><use href="#arrow"/></svg></a>
+</header>
+<main id="top">
+<section id="studio" class="wrap hero">
+ <div class="intro">
+  <p class="eyebrow"><i></i> Android application &nbsp; / &nbsp; 5.13</p>
+  <h1>The offline<br><em>fitting room.</em></h1>
+  <p class="lead">Try a new look without sending a portrait to the cloud. Krishna Atelier runs six vision and diffusion models on Android and keeps the fitting on your phone.</p>
+  <div class="ctas"><a class="button" href="https://github.com/saikrishna070304/krishna-atelier/releases/download/v5.13.29/Krishna-Atelier-Portfolio.apk"><svg><use href="#download"/></svg>Download APK <span>72 MB</span></a>
+   <a class="link" href="#install">Setup guide <span>↓</span></a>
+  </div>
+  <div class="selection">
+   <p class="micro">Choose a garment</p>
+   <div class="choices" role="group" aria-label="Choose a recorded fitting">
+    <button data-id="jacket" aria-pressed="true"><b></b>Leather jacket</button>
+    <button data-id="polo" aria-pressed="false"><b></b>Green polo</button>
+    <button data-id="shirt" aria-pressed="false"><b></b>Black shirt</button>
+   </div>
+  </div>
+ </div>
+ <figure>
+  <div id="compare">
+   <img id="after" src="assets/jacket.webp" alt="Fictional model in the selected leather jacket" fetchpriority="high">
+   <img id="before" src="assets/input.webp" alt="The same model in the original blue T-shirt" fetchpriority="high">
+   <span class="tag start">Original</span><span class="tag end">Try-on</span>
+   <div class="bar"><span><svg><use href="#drag"/></svg></span></div>
+   <input aria-label="Compare original on left with fitting on right" type="range" min="0" max="100" value="43">
+  </div>
+  <figcaption><span class="micro"><svg><use href="#drag"/></svg> Drag to compare</span><span>Recorded desktop run · synthetic portrait</span></figcaption>
+ </figure>
+</section>
+<section class="dark" id="engineering">
+ <div class="wrap engineering">
+  <div class="mobile"><img src="assets/home.webp" alt="Atelier home screen with a terracotta tee and ink trousers, weather preset and outfit controls" loading="lazy" width="1170" height="2550"></div>
+  <div class="explain">
+   <p class="eyebrow"><i></i> Under the hood</p>
+   <h2>One wardrobe.<br>Two data paths.</h2>
+   <p>The fitting room can work in airplane mode after setup. Weather and wardrobe sync have separate network paths, each with a specific purpose.</p>
+   <details open>
+    <summary>01<span>On-device inference</span></summary>
+    <p>Kotlin prepares the pose and product image, reuses matching encodings and runs 28 steps for each of three candidates. A local scorer compares the garments before the app blends the winner into the source portrait.</p>
+    <a href="https://github.com/saikrishna070304/krishna-atelier/blob/main/app/src/main/java/com/example/StudioEngine.kt">Read StudioEngine.kt <svg><use href="#arrow"/></svg></a>
+   </details>
+   <details>
+    <summary>02<span>Memory and recovery</span></summary>
+    <p>CPU threads and cache size adapt to available resources. The engine records each completed step in private storage. A fingerprint prevents a different garment or pose from resuming the wrong fitting.</p>
+    <a href="https://github.com/saikrishna070304/krishna-atelier/blob/main/app/src/main/java/com/example/StudioState.kt">Inspect checkpoint recovery <svg><use href="#arrow"/></svg></a>
+   </details>
+   <details>
+    <summary>03<span>Encrypted device sync</span></summary>
+    <p>Paired phones exchange a garment catalog and thumbnails using encrypted messages. A relay allows transfers between phones that are online at different times. The fitting gallery and pose files stay outside this catalog.</p>
+    <a href="https://github.com/saikrishna070304/krishna-atelier/blob/main/app/src/main/java/com/example/RelayJob.kt">Explore RelayJob.kt <svg><use href="#arrow"/></svg></a>
+   </details>
+   <details>
+    <summary>04<span>Weather-aware styling</span></summary>
+    <p>Choose a weather preset offline or request a forecast from Open-Meteo with a city or permitted location. Temperature and rain probability influence layers and footwear.</p>
+    <a href="https://github.com/saikrishna070304/krishna-atelier/blob/main/app/src/main/java/com/example/context/ContextSyncService.kt">See the data flow <svg><use href="#arrow"/></svg></a>
+   </details>
+  </div>
+ </div>
+</section>
+<section class="wrap evidence" id="evidence">
+ <p class="eyebrow"><i></i> Engineering notes</p>
+ <h2>What changed in build 29?</h2>
+ <div class="split">
+  <div><h3>Fewer copies, same outputs.</h3><p>In 43 attention blocks, the model repeated the same keys and values across 14 heads. The revised ONNX graphs let the heads share those tensors. A desktop CPU check compared 24 garment tensors and one fitting tensor. All 25 matched exactly.</p>
+  <a class="link" href="https://github.com/saikrishna070304/krishna-atelier/blob/main/tools/attention29.py">Review the graph rewrite <svg><use href="#arrow"/></svg></a></div>
+  <div class="chart"><p class="micro">CPU probe · lower is better</p>
+   <div>Build 28<span>41.32 s</span></div><div class="line"></div>
+   <div>Build 29<span>38.11 s</span></div><div class="line current"></div>
+   <p>One garment pass and one conditional fit on a Ryzen 7 260 laptop. A single measurement excludes session loading. Full phone runtime remains unverified.</p>
+  </div>
+ </div>
+ <div class="checks">
+   <div><strong>22</strong><span>Targeted tests passed on build 29</span></div>
+   <div><strong>4 / 4</strong><span>Desktop reference images matched pixel for pixel</span></div>
+   <div><strong>0</strong><span>Cloud image calls needed for a fitting</span></div>
+ </div>
+ <p class="footnote">The interactive demo uses a fictional portrait and recorded Mobile-VTON desktop results. The four reference checks used a separate private dataset. Mobile performance, end-to-end sync on two physical phones and fit accuracy still need device testing.</p>
+</section>
+<section class="install" id="install">
+<div class="wrap split">
+ <div><p class="eyebrow"><i></i> Android preview</p><h2>Try Atelier.</h2><p>Browse the wardrobe with the small APK. Add the model pack for offline generation on a compatible phone.</p><a class="link" href="https://github.com/saikrishna070304/krishna-atelier/releases/tag/v5.13.29">Release notes &amp; checksums <svg><use href="#arrow"/></svg></a></div>
+ <ol>
+  <li><a href="https://github.com/saikrishna070304/krishna-atelier/releases/download/v5.13.29/Krishna-Atelier-Portfolio.apk">Install the signed APK · 72 MB <svg><use href="#download"/></svg></a><p>Android 7 or newer. The portfolio edition installs separately. Review the signing certificate before sideloading.</p></li>
+  <li><a href="https://github.com/saikrishna070304/krishna-atelier/releases/download/v5.13.29/Mobile-VTON-Accelerated29.zip">Optional model pack · 1.63 GB <svg><use href="#download"/></svg></a><p>Keep the ZIP intact. Allow 2 GB of additional space for setup. Full generation requires a 64-bit phone, about 8 GB RAM and 5,200 MiB available.</p></li>
+  <li><strong>Open Portraits → Fitting room → Offline AI</strong><p>Select a top or jacket, import the ZIP and choose your pose. Keep the app open. CPU rendering can take hours.</p></li>
+ </ol>
+</div>
+</section>
+</main>
+<footer class="wrap"><a class="brand" href="#top"><img src="mark.svg" width="36" height="36" alt="">Krishna Atelier</a><span>Mobile-VTON · Wan et al. · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></span><a class="code" href="https://github.com/saikrishna070304">@saikrishna070304 <svg><use href="#arrow"/></svg></a></footer>
+</body></html>
