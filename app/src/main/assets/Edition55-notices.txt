@@ -1,0 +1,13 @@
+Krishna Atelier 5.5 · Third-party additions
+
+pose55.onnx
+OpenCV Zoo, MediaPipe Pose Estimation, unmodified pose_estimation_mediapipe_2023mar.onnx
+https://github.com/opencv/opencv_zoo/tree/main/models/pose_estimation_mediapipe
+SHA-256 9D89C599319A18FB7D2E28451A883476164543182BAFCA5F09EB2CF767ED2F3F
+Apache License 2.0, see POSE-LICENSE.
+
+ZXing core 3.5.3
+Copyright ZXing authors. Unmodified Maven artifact com.google.zxing:core:3.5.3
+https://github.com/zxing/zxing/tree/zxing-3.5.3
+SHA-256 8D8064C1636FDAEF7189DD9055C7D59950A8940A12F2293956446EC3C109FD82
+Apache License 2.0, see ZXING-LICENSE.

@@ -1,0 +1,6 @@
+Background removal uses U²-Net (small model), by Xuebin Qin et al.
+https://github.com/xuebinqin/U-2-Net
+ONNX version distributed by rembg, https://github.com/danielgatis/rembg/releases/download/v0.0.0/u2netp.onnx
+See U2-LICENSE (Apache 2.0).
+ONNX Runtime 1.22.0 by Microsoft, https://github.com/microsoft/onnxruntime
+See ORT-LICENSE (MIT).

@@ -1,0 +1,4 @@
+Mobile-VTON by Zhenchen Wan, Ce Chen, Runqi Lin, Jiaxin Huang, Tianxi Chen, Yanwu Xu and Tongliang Liu.
+https://github.com/tmllab/2026_CVPR_Mobile-VTON at 57410f20ac0e1703af795702e10473565feaa711
+https://huggingface.co/AndrewChoyCS/Mobile-VTON
+Converted and adapted for offline desktop testing, with static ONNX graphs, optional weight quantization and separate sequential guidance. Mobile-VTON code and checkpoints and derivatives are licensed under CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/ . Noncommercial use only. Retain attribution and share adaptations under the same license. Third party components retain their own licenses.

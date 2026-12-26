@@ -1,0 +1,407 @@
+<resources>
+    <string name="app_name">Atelier</string>
+    <string name="nav_closet">Closet</string>
+    <string name="nav_stylist">Stylist</string>
+    <string name="nav_camera">Camera</string>
+    <string name="closet_screen_title">My Closet</string>
+    <string name="closet_screen_subtitle">Your personal wardrobe</string>
+    <string name="closet_filter_all">All</string>
+    <string name="closet_sort_newest">Newest</string>
+    <string name="closet_sort_oldest">Oldest</string>
+    <string name="closet_sort_toggle_cd">Toggle sort order</string>
+    <string name="closet_add_piece_fab">Add Piece</string>
+    <string name="closet_import_photo">Import photos</string>
+    <string name="closet_open_camera">Open Camera</string>
+    <string name="closet_detail_category_label">Category</string>
+    <string name="closet_detail_tags_label">Context Tags</string>
+    <string name="closet_add_custom_tag_cta">+ Custom</string>
+    <string name="closet_custom_tag_placeholder">Add tag (e.g. linen, waterproof)</string>
+    <string name="closet_custom_tag_add_cd">Add custom tag</string>
+    <string name="closet_filter_tags_label">Tags</string>
+    <string name="closet_empty_filter_title">No pieces match this filter</string>
+    <string name="closet_empty_filter_body">Try another search or clear your filters to see all your clothes.</string>
+    <string name="closet_show_all_cta">Show All Pieces</string>
+    <string name="closet_detail_captured_label">Added %1$s</string>
+    <string name="closet_detail_delete_cta">Remove</string>
+    <string name="closet_detail_analyze_cta">Analyze with Gemini</string>
+    <string name="closet_detail_analyzing">Analyzing garment…</string>
+    <string name="closet_previously_worn_badge">Worn %1$d×</string>
+    <string name="closet_back_to_closet_cd">Return to Closet</string>
+    <string name="stylist_tagged_summary">%1$d of %2$d pieces tagged for richer AI context</string>
+    <string name="stylist_screen_title">Studio</string>
+    <string name="stylist_screen_subtitle">Build, compare and try on outfits</string>
+    <string name="stylist_simulated_badge">Simulated Weather &amp; Calendar</string>
+    <string name="stylist_weather_section">Weather &amp; Climate</string>
+    <string name="stylist_calendar_section">Today\'s Calendar</string>
+    <string name="stylist_wardrobe_summary_one">1 uploaded garment ready for analysis</string>
+    <string name="stylist_wardrobe_summary_many">%1$d uploaded garments ready for analysis</string>
+    <string name="stylist_wardrobe_empty_warning">Add a few clean pieces to get outfit ideas on this device.</string>
+    <string name="stylist_avoid_repeats_label">Prioritize fresh, unworn combinations</string>
+    <string name="stylist_custom_note_label">Optional mood or dress note</string>
+    <string name="stylist_custom_note_placeholder">e.g. Comfortable shoes for walking, minimalist vibe</string>
+    <string name="stylist_generate_cta">Curate Outfit with Gemini</string>
+    <string name="stylist_suggest_new_pair_cta">Suggest New Pair</string>
+    <string name="stylist_mark_worn_cta">Mark Outfit Worn</string>
+    <string name="stylist_loading_message">Gemini is analyzing your wardrobe metadata, weather, and schedule…</string>
+    <string name="stylist_retry_cta">Try Again</string>
+    <string name="stylist_selected_pieces_label">Recommended Pairing</string>
+    <string name="stylist_weather_tip_label">Weather Adaptation</string>
+    <string name="stylist_occasion_tip_label">Calendar Fit</string>
+    <string name="stylist_color_tip_label">Color &amp; Texture Harmony</string>
+    <string name="stylist_repeat_tip_label">Wear History Check</string>
+    <string name="stylist_additions_label">Optional Finishing Touches</string>
+    <string name="stylist_confidence_badge">%1$d%% match</string>
+    <string name="stylist_worn_logged">Marked as worn — future picks will prioritize fresh pairs.</string>
+    <string name="camera_studio_subtitle">Wardrobe Capture</string>
+    <string name="camera_framing_hint">Center one piece on a plain, contrasting background</string>
+    <string name="camera_permission_title">Photograph Your Wardrobe</string>
+    <string name="camera_permission_body">Grant camera access to capture your tops, jackets, dresses, and shoes directly into your Atelier digital closet.</string>
+    <string name="camera_permission_cta">Enable Camera</string>
+    <string name="camera_permission_settings_cta">Open App Settings</string>
+    <string name="camera_pick_from_gallery">Choose from Photos</string>
+    <string name="camera_shutter_cd">Capture clothing photo</string>
+    <string name="camera_flip_cd">Switch between front and rear camera</string>
+    <string name="camera_flash_off_cd">Flash off. Tap to switch to auto flash</string>
+    <string name="camera_flash_auto_cd">Flash auto. Tap to switch to flash on</string>
+    <string name="camera_flash_on_cd">Flash on. Tap to turn flash off</string>
+    <string name="camera_gallery_cd">Import clothing photo from library</string>
+    <string name="camera_closet_badge_cd">View captured wardrobe photos</string>
+    <string name="camera_review_title">Review Garment</string>
+    <string name="camera_review_retake">Retake</string>
+    <string name="camera_review_save">Save to Closet</string>
+    <string name="camera_review_image_cd">Captured clothing item preview</string>
+    <string name="camera_saved_toast">Saved to your Atelier closet</string>
+    <string name="camera_capture_error">Unable to capture photo. Please try again.</string>
+    <string name="camera_init_error">Camera preview could not start on this device.</string>
+    <string name="camera_import_error">Unable to import the selected photo.</string>
+    <string name="closet_sheet_title">Captured Pieces</string>
+    <string name="closet_sheet_empty_title">Add your first piece</string>
+    <string name="closet_sheet_empty_body">Photograph one piece or choose a photo. Atelier cleans the background on your phone. Check the color and type before saving.</string>
+    <string name="closet_delete_cd">Delete clothing photo</string>
+    <string name="closet_close_cd">Close preview</string>
+    <string name="closet_item_photo_cd">Captured garment photo</string>
+    <string name="closet_pieces_count_one">1 piece</string>
+    <string name="closet_pieces_count_many">%1$d pieces</string>
+    <string name="category_top">Top</string>
+    <string name="category_bottom">Bottom</string>
+    <string name="category_outerwear">Outerwear</string>
+    <string name="category_dress">Dress</string>
+    <string name="category_shoes">Shoes</string>
+    <string name="category_accessory">Accessory</string>
+
+    <!-- Navigation additions -->
+    <string name="nav_lookbook">Lookbook</string>
+    <string name="nav_pack">Pack</string>
+
+    <!-- Laundry & Batch Tagging -->
+    <string name="closet_laundry_badge">In Laundry</string>
+    <string name="closet_ready_badge">Ready to Wear</string>
+    <string name="closet_hide_laundry_chip">Hide Laundry (%1$d)</string>
+    <string name="closet_detail_mark_laundry">Move to Laundry</string>
+    <string name="closet_detail_mark_clean">Mark Clean</string>
+    <string name="closet_batch_select_cta">Select</string>
+    <string name="closet_batch_done_cta">Done</string>
+    <string name="closet_batch_selected_count">%1$d selected</string>
+    <string name="closet_batch_select_all">All</string>
+    <string name="closet_batch_tag_cta">Tag Selected</string>
+    <string name="closet_batch_laundry_cta">To Laundry</string>
+    <string name="closet_batch_clean_cta">Mark Clean</string>
+    <string name="closet_batch_sheet_title">Batch Tag %1$d Pieces</string>
+    <string name="closet_batch_tag_applied">Applied #%1$s to %2$d pieces</string>
+    <string name="stylist_laundry_skipped_note">%1$d in laundry skipped</string>
+
+    <!-- Live Weather & Calendar Sync -->
+    <string name="stylist_live_badge">Live Context Active</string>
+    <string name="stylist_live_weather_cta">Live Weather</string>
+    <string name="stylist_live_weather_loading">Locating…</string>
+    <string name="stylist_sync_calendar_cta">Sync Calendar</string>
+    <string name="stylist_sync_calendar_loading">Syncing…</string>
+    <string name="stylist_add_event_cta">+ Event</string>
+    <string name="stylist_live_pill">LIVE</string>
+    <string name="stylist_location_denied">Location is off. Choose a preset or search for a city.</string>
+    <string name="stylist_calendar_denied">Calendar permission denied — use presets or add a custom event.</string>
+    <string name="stylist_custom_event_dialog_title">Add Schedule Event</string>
+    <string name="stylist_event_title_label">Event title</string>
+    <string name="stylist_event_title_hint">e.g. Rooftop Birthday Dinner</string>
+    <string name="stylist_event_time_label">Time window</string>
+    <string name="stylist_event_time_hint">e.g. 7:00 PM – 10:00 PM</string>
+    <string name="stylist_event_occasion_label">Occasion</string>
+    <string name="stylist_event_dress_code_label">Dress code</string>
+    <string name="stylist_event_venue_label">Venue notes (optional)</string>
+    <string name="stylist_event_venue_hint">e.g. Outdoor terrace, lots of walking</string>
+    <string name="stylist_event_save_cta">Add to Today</string>
+    <string name="stylist_event_cancel_cta">Cancel</string>
+
+    <!-- Virtual Try-On -->
+    <string name="tryon_section_title">Virtual Try-On Studio</string>
+    <string name="tryon_section_subtitle">Choose a full-body photo for an offline collage or a Gemini try-on.</string>
+    <string name="tryon_pick_portrait_cta">Choose full-body photo</string>
+    <string name="tryon_change_portrait_cta">Change Photo</string>
+    <string name="tryon_generate_cta">Preview Me Wearing This</string>
+    <string name="tryon_regenerate_cta">Regenerate Try-On</string>
+    <string name="tryon_loading_message">Generating your virtual try-on preview (may take 30–60s)…</string>
+    <string name="tryon_portrait_ready">Use Arrange on my photo above to adjust the pieces offline.</string>
+    <string name="tryon_portrait_cd">User portrait for virtual try-on</string>
+    <string name="tryon_result_cd">Generated virtual try-on preview</string>
+    <string name="stylist_save_look_cta">Save to Lookbook</string>
+    <string name="stylist_look_saved_toast">Saved to your Atelier Lookbook</string>
+
+    <!-- Outfit Lookbook, Wear Calendar & Insights -->
+    <string name="lookbook_screen_title">Lookbook</string>
+    <string name="lookbook_screen_subtitle">Saved Outfits &amp; Wear Archive</string>
+    <string name="lookbook_tab_looks">Saved Looks</string>
+    <string name="lookbook_tab_history">Wear Log</string>
+    <string name="lookbook_tab_insights">Insights</string>
+    <string name="lookbook_empty_looks_title">No saved looks yet</string>
+    <string name="lookbook_empty_looks_body">Curate an outfit in Studio and tap Save to Lookbook to build your personal style archive.</string>
+    <string name="lookbook_empty_history_title">No outfits logged yet</string>
+    <string name="lookbook_empty_history_body">Tap Mark Outfit Worn in Stylist or Wear Today on a saved look to track your daily wear calendar.</string>
+    <string name="lookbook_open_stylist_cta">Go to Studio</string>
+    <string name="lookbook_wear_today_cta">Wear Today</string>
+    <string name="lookbook_favorite_cd">Toggle favorite look</string>
+    <string name="lookbook_delete_cd">Delete saved look</string>
+    <string name="lookbook_worn_times">Worn %1$d×</string>
+    <string name="lookbook_insights_utilization_title">Wardrobe Utilization</string>
+    <string name="lookbook_insights_utilization_body">%1$d of %2$d pieces worn at least once (%3$d%%)</string>
+    <string name="lookbook_insights_unworn_title">Unworn Gems</string>
+    <string name="lookbook_insights_unworn_subtitle">Fresh pieces waiting for their debut</string>
+    <string name="lookbook_insights_most_worn_title">Most-Worn Staples</string>
+    <string name="lookbook_insights_laundry_title">Currently in Laundry</string>
+    <string name="lookbook_insights_all_worn">Every piece in your closet has been worn!</string>
+    <string name="lookbook_insights_no_wears">Log outfits as worn to unlock your rotation analytics.</string>
+
+    <!-- Trip Packing Planner -->
+    <string name="packing_screen_title">Trip Packing</string>
+    <string name="packing_screen_subtitle">AI Capsule Wardrobe Planner</string>
+    <string name="packing_destination_label">Destination</string>
+    <string name="packing_destination_hint">e.g. Kyoto, Japan or Paris, France</string>
+    <string name="packing_days_label">Trip length</string>
+    <string name="packing_days_value">%1$d days</string>
+    <string name="packing_climate_label">Expected climate</string>
+    <string name="packing_activities_label">Planned activities</string>
+    <string name="packing_notes_label">Packing notes (optional)</string>
+    <string name="packing_notes_hint">e.g. Carry-on only, comfortable walking shoes</string>
+    <string name="packing_generate_cta">Build Capsule Packing List</string>
+    <string name="packing_loading_message">Atelier is assembling a mix-and-match capsule from your clean closet…</string>
+    <string name="packing_progress_label">%1$d of %2$d packed</string>
+    <string name="packing_checklist_title">Capsule Checklist</string>
+    <string name="packing_day_plans_title">Day-by-Day Outfit Plan</string>
+    <string name="packing_missing_title">Suggested Essentials to Bring</string>
+    <string name="packing_tips_title">Stylist Packing Tips</string>
+    <string name="packing_saved_trips_title">Saved Trips</string>
+    <string name="packing_new_trip_cta">New Trip</string>
+    <string name="packing_delete_trip_cd">Delete trip plan</string>
+    <string name="packing_empty_wardrobe_note">Add clean pieces to your Closet first so Atelier can pack from your wardrobe.</string>
+
+    <!-- Navigation: Planner & Calendar -->
+    <string name="nav_planner">Planner</string>
+    <string name="nav_calendar">Calendar</string>
+
+    <!-- Gemini API Settings Modal (API Key Only) -->
+    <string name="settings_open_cd">Open Gemini API settings</string>
+    <string name="settings_gemini_title">Gemini settings</string>
+    <string name="settings_gemini_status_saved">Gemini is on · Key saved</string>
+    <string name="settings_gemini_status_default">Gemini is off</string>
+    <string name="settings_gemini_description">Local outfit ideas work without a key. Saving a key enables Google Gemini. When you use AI tools, your prompts, closet details, trip plans or selected photos (including portraits) may go to Google. Your key is encrypted on this device. Remove it to turn Gemini off.</string>
+    <string name="settings_gemini_key_label">New Gemini API key</string>
+    <string name="settings_gemini_key_placeholder">AIza...</string>
+    <string name="settings_toggle_key_cd">Toggle API key visibility</string>
+    <string name="settings_gemini_remove_cta">Remove Key</string>
+    <string name="settings_gemini_save_cta">Save Key</string>
+
+    <!-- Floating Gemini Sparkle Chat Popover -->
+    <string name="chat_panel_title">Atelier stylist</string>
+    <string name="chat_thinking_label">Styling with your closet context…</string>
+    <string name="chat_input_placeholder">Ask about outfits, weather, or styling…</string>
+    <string name="chat_send_cd">Send message</string>
+    <string name="chat_toggle_cd">Open stylist chat</string>
+
+    <!-- Smart Scan, Vision Tagging, Laundry & JSON Backup -->
+    <string name="review_vision_scanning">Scanning garment with Gemini Vision…</string>
+    <string name="review_vision_scan_cta">Gemini Vision Scan</string>
+    <string name="review_garment_name_label">Garment name</string>
+    <string name="review_price_label">Price (optional)</string>
+    <string name="review_rain_gear_chip">Rain Gear</string>
+    <string name="closet_wash_all_cta">Wash All (%1$d)</string>
+    <string name="closet_auto_laundry_chip">Auto-laundry worn</string>
+    <string name="closet_export_json_cta">Back up closet</string>
+    <string name="closet_import_json_cta">Restore closet</string>
+    <string name="closet_wash_all_done">All laundry marked clean and ready to style.</string>
+    <string name="closet_export_success">Saved your private closet ZIP with garment photos.</string>
+    <string name="closet_import_success">Restored garment photos and merged your records.</string>
+    <string name="closet_backup_error">Backup did not finish. Check the file and free space.</string>
+
+    <!-- Live Weather, Mood, Day-to-Night, Curated Daily Looks & Studio Try-On -->
+    <string name="stylist_mood_section">Today\'s Mood</string>
+    <string name="stylist_my_location_cta">My Location</string>
+    <string name="stylist_city_sync_dialog_title">Sync Live City Weather</string>
+    <string name="stylist_city_input_label">City name</string>
+    <string name="stylist_city_input_hint">e.g. Tokyo, London, Mumbai, New York</string>
+    <string name="stylist_city_sync_cta">Sync Weather</string>
+    <string name="stylist_apply_transition_cta">Apply Transition Look</string>
+    <string name="stylist_transition_applied_cta">Transition Look Active</string>
+    <string name="stylist_daily_looks_title">Today\'s Curated Looks (%1$d)</string>
+    <string name="tryon_studio_model_ready">Studio fashion model selected for photorealistic try-on</string>
+    <string name="tryon_mode_user_photo">My Photo</string>
+    <string name="tryon_mode_studio_model">Studio Model</string>
+    <string name="tryon_generate_realistic_cta">Generate Realistic AI Try-On</string>
+    <string name="lookbook_choose_collection_title">Save to Lookbook Collection</string>
+    <string name="lookbook_choose_collection_body">Choose a collection so you can reload this look and its try-on snapshot in one tap.</string>
+
+    <!-- Unified Planner, Lookbooks & Insights -->
+    <string name="planner_screen_title">Planner</string>
+    <string name="planner_screen_subtitle">7-Day Schedule, Packing, Lookbooks &amp; Insights</string>
+    <string name="planner_tab_weekly">7-Day Plan</string>
+    <string name="planner_tab_travel_pack">Travel Pack</string>
+    <string name="planner_tab_lookbooks">Lookbooks</string>
+    <string name="planner_weekly_headline">A week of outfits</string>
+    <string name="planner_weekly_subcopy">Plan around your weather and mood. Swap any day to change the lineup.</string>
+    <string name="planner_weekly_generate_cta">Refresh 7-Day Plan</string>
+    <string name="planner_weekly_empty_ready">Use Refresh to build a schedule from your clean pieces. A small closet may repeat outfits.</string>
+    <string name="planner_swap_cta">Swap Look</string>
+    <string name="lookbook_load_look_cta">Load Look</string>
+    <string name="insights_style_today_cta">Style Today</string>
+    <string name="insights_cpw_title">Cost-Per-Wear Leaderboard</string>
+    <string name="insights_cpw_empty_hint">Add an optional price to garments in My Closet to track cost-per-wear value.</string>
+    <string name="insights_gap_advisor_title">Wardrobe Gap &amp; Shopping Advisor</string>
+    <string name="insights_gap_complete">Your closet already covers every core capsule staple!</string>
+    <string name="insights_gap_unlocks_badge">+%1$d pairs</string>
+
+    <!-- Visual Outfit Calendar -->
+    <string name="calendar_screen_title">Outfit Calendar</string>
+    <string name="calendar_screen_subtitle">Past Wears &amp; Variety-Checked Future Plans</string>
+    <string name="calendar_legend_worn">Worn</string>
+    <string name="calendar_legend_planned">Planned</string>
+    <string name="calendar_selected_date_title">Schedule · %1$s</string>
+    <string name="calendar_variety_hint">AI checks past wears and adjacent planned dates to keep every outfit fresh.</string>
+    <string name="calendar_occasion_label">Occasion or dress code</string>
+    <string name="calendar_occasion_hint">e.g. Client presentation, Gallery date, Sunday brunch</string>
+    <string name="calendar_ai_suggest_cta">AI Suggest Varied</string>
+    <string name="calendar_pick_outfit_cta">Pick Pieces</string>
+    <string name="calendar_date_empty_note">No outfit logged or planned for this date yet. Let AI suggest a varied look or pick pieces manually.</string>
+    <string name="calendar_upcoming_title">Upcoming Planned Outfits</string>
+
+    <!-- Local Notifications: Daily Outfit Reminders & Day-to-Night Transition Alerts -->
+    <string name="notif_channel_daily_name">Daily Outfit Reminders</string>
+    <string name="notif_channel_daily_desc">Morning reminders to review your planned outfit in the Atelier Calendar.</string>
+    <string name="notif_channel_transition_name">Day-to-Night Transition Alerts</string>
+    <string name="notif_channel_transition_desc">Alerts when your schedule shifts from daytime to evening dress codes or cooler evening weather.</string>
+    <string name="notif_daily_planned_title">Today\'s Planned Look: %1$s</string>
+    <string name="notif_daily_weekly_title">7-Day Rotation Ready: %1$s</string>
+    <string name="notif_daily_weekly_body">Open your Atelier Calendar to confirm today\'s outfit or swap pieces.</string>
+    <string name="notif_daily_empty_title">Check Today\'s Outfit Calendar</string>
+    <string name="notif_daily_empty_body">Review your schedule and pick a fresh, varied outfit from your Atelier closet.</string>
+    <string name="notif_transition_title">Day-to-Night Alert: %1$s</string>
+    <string name="notif_transition_fallback_body">Tap to apply a removable-layer Day-to-Night transition outfit in Studio.</string>
+    <string name="notif_open_cd">Manage outfit reminders and transition alerts</string>
+    <string name="notif_dialog_title">Reminders &amp; Alerts</string>
+    <string name="notif_permission_banner_body">Allow Android notifications so Atelier can remind you to check your planned calendar outfit and alert you of Day-to-Night shifts.</string>
+    <string name="notif_permission_allow_cta">Allow Notifications</string>
+    <string name="notif_permission_denied_feedback">Notification permission was denied. Enable notifications in Android settings to receive alerts.</string>
+    <string name="notif_daily_toggle_title">Daily Outfit Calendar Reminder</string>
+    <string name="notif_daily_toggle_subtitle">Reminds you daily to review today\'s planned look and keep your rotation varied.</string>
+    <string name="notif_time_label">Daily reminder time</string>
+    <string name="notif_time_earlier_cd">Move reminder 15 minutes earlier</string>
+    <string name="notif_time_later_cd">Move reminder 15 minutes later</string>
+    <string name="notif_transition_toggle_title">Day-to-Night Transition Alerts</string>
+    <string name="notif_transition_toggle_subtitle">Notifies you when back-to-back daytime and evening events or temperature drops call for a transition layer.</string>
+    <string name="notif_preview_section_label">Instant Local Preview</string>
+    <string name="notif_test_daily_cta">Send Test Daily Reminder</string>
+    <string name="notif_test_transition_cta">Send Test Day-to-Night Alert</string>
+    <string name="notif_test_daily_sent">Daily outfit reminder notification sent.</string>
+    <string name="notif_test_transition_sent">Day-to-Night transition alert notification sent.</string>
+    <string name="calendar_reminder_card_active">Daily reminder at %1$s</string>
+    <string name="calendar_reminder_card_inactive">Daily outfit reminders are off</string>
+    <string name="calendar_reminder_d2n_on">Day-to-Night alerts active</string>
+    <string name="calendar_reminder_d2n_off">Day-to-Night alerts off</string>
+    <string name="calendar_reminder_configure_cta">Configure</string>
+    <string name="notif_transition_time_label">Scheduled transition alert</string>
+    <string name="notif_transition_auto_hint">Automatically shifts 90 min before evening calendar events when detected.</string>
+    <string name="calendar_log_worn_cta">Log Worn</string>
+    <string name="calendar_mode_plan">Plan Date</string>
+    <string name="calendar_mode_log_worn">Log as Worn</string>
+    <string name="calendar_save_plan_cta">Save Plan</string>
+    <string name="calendar_save_worn_cta">Log Outfit</string>
+    <string name="calendar_month_summary">%1$d worn · %2$d planned · %3$d%% variety</string>
+    <string name="calendar_reminder_d2n_scheduled">Day-to-Night alert at %1$s</string>
+
+    <!-- Enhanced Studio Flatlays -->
+    <string name="flatlay_enhance_cta">Studio flatlay</string>
+    <string name="flatlay_enhancing_label">Enhancing…</string>
+    <string name="flatlay_enhanced_badge">Clean background</string>
+    <string name="flatlay_short_badge">Cleaned</string>
+    <string name="flatlay_revert_cta">Original</string>
+
+    <!-- Custom Closet Display Settings -->
+    <string name="display_settings_title">Custom Display</string>
+    <string name="display_settings_subtitle">View your closet in high-resolution and customize grid layout, framing, and grouping.</string>
+    <string name="display_columns_label">Grid columns</string>
+    <string name="display_aspect_label">Card framing</string>
+    <string name="display_group_label">Group wardrobe by</string>
+    <string name="display_highres_title">High-Resolution Mode</string>
+    <string name="display_highres_subtitle">Render full-resolution garment details without thumbnail downscaling.</string>
+    <string name="display_labels_title">Labels &amp; Cost-Per-Wear</string>
+    <string name="display_labels_subtitle">Display garment names, categories, color dots, and cost-per-wear on grid cards.</string>
+    <string name="display_tags_title">Context Tag Pills</string>
+    <string name="display_tags_subtitle">Show style and occasion tags directly on closet grid items.</string>
+
+    <!-- Mirror & Virtual Selfies -->
+    <string name="selfies_studio_title">Mirror &amp; Virtual Selfies</string>
+    <string name="selfies_studio_subtitle">Compare how you actually wore each look with AI virtual try-on previews.</string>
+    <string name="selfies_monthly_badge">%1$d / %2$d virtual selfies left</string>
+    <string name="selfies_limit_reached">You have used all 50 virtual selfies for this month — resets next month.</string>
+    <string name="selfies_empty_hint">Attach a Mirror Selfie to any worn look in Calendar or generate a Virtual Try-On in Studio to build your gallery.</string>
+    <string name="selfies_mirror_tag">Mirror Selfie</string>
+    <string name="selfies_virtual_tag">Virtual Selfie</string>
+    <string name="calendar_add_mirror_selfie_cta">Mirror Selfie</string>
+    <string name="calendar_update_mirror_selfie_cta">Update Selfie</string>
+
+    <!-- Deeper Wardrobe Investment Dashboard -->
+    <string name="planner_tab_dashboard">Dashboard</string>
+    <string name="planner_tab_inspiration">Inspiration</string>
+    <string name="planner_tab_social">Social</string>
+    <string name="dashboard_investment_title">Wardrobe Investment Dashboard</string>
+    <string name="dashboard_total_invested">Total Invested</string>
+    <string name="dashboard_underused_value">Underused Value</string>
+    <string name="dashboard_avg_cpw">Avg Cost/Wear</string>
+    <string name="dashboard_category_breakdown">Category Spend &amp; Utilization</string>
+
+    <!-- Inspiration Moodboard -->
+    <string name="inspo_headline">Style Inspiration Board</string>
+    <string name="inspo_subcopy">Gather outfit references and recreate them instantly using pieces already in your closet.</string>
+    <string name="inspo_add_cta">Pin Style Reference</string>
+    <string name="inspo_empty_title">No style references pinned yet</string>
+    <string name="inspo_empty_body">Import editorial photos, street style looks, or color palettes from your library to keep close when getting dressed.</string>
+    <string name="inspo_delete_cd">Delete inspiration reference</string>
+    <string name="inspo_matched_pieces_label">Matched From Your Closet</string>
+    <string name="inspo_recreate_cta">Recreate From My Closet</string>
+    <string name="inspo_matching_cta">Matching closet…</string>
+    <string name="inspo_dialog_title">Save Style Reference</string>
+    <string name="inspo_title_label">Reference title</string>
+    <string name="inspo_title_hint">e.g. Monochrome Trench Silhouette</string>
+    <string name="inspo_notes_label">Styling notes (optional)</string>
+    <string name="inspo_notes_hint">e.g. Oversized blazer + crisp white tee + loafers</string>
+    <string name="inspo_save_pin_cta">Save to Board</string>
+
+    <!-- Social Styling -->
+    <string name="social_headline">Social Styling</string>
+    <string name="social_subcopy">Choose which clean pieces to share by text. Photos stay on your device. You can also style a look together on this phone.</string>
+    <string name="social_request_label">Styling request (optional)</string>
+    <string name="social_request_hint">e.g. Style me for a rooftop art opening</string>
+    <string name="social_share_cta">Choose pieces to share</string>
+    <string name="social_friend_mode_cta">Friend Mode</string>
+    <string name="social_import_reply_cta">Import Reply</string>
+    <string name="social_empty_title">No friend-styled looks yet</string>
+    <string name="social_empty_body">Send a closet invite to a friend, hand them your phone in Friend Mode, or paste a friend\'s styled look reply to try it on.</string>
+    <string name="social_styled_by_badge">Styled by %1$s</string>
+    <string name="social_share_look_cd">Share styled look</string>
+    <string name="social_load_and_tryon_cta">Load in Stylist &amp; Try On</string>
+    <string name="social_friend_dialog_title">Friend Stylist Mode</string>
+    <string name="social_stylist_name_label">Friend\'s name</string>
+    <string name="social_outfit_title_label">Look title</string>
+    <string name="social_stylist_note_label">Styling note (optional)</string>
+    <string name="social_save_look_cta">Save Friend Look</string>
+    <string name="social_import_dialog_title">Import Friend-Styled Look</string>
+    <string name="social_import_dialog_body">Paste the JSON reply your friend sent back from your Atelier closet invite.</string>
+    <string name="social_import_confirm_cta">Import Look</string>
+</resources>
